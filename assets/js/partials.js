@@ -42,6 +42,13 @@ const NEWS = `
   </article>
 
   <article>
+    <p>Right after BNP15, <a href="https://alpine-bnp.github.io/"><b>Alpine
+    BNP 2027</b></a> will be held at Ostello Antonio Curò in the <b>Orobie
+    Alps, Italy</b>, <b>July 3–5, 2027</b>. Poster submissions are open until
+    <b>January 31, 2027</b>.</p>
+  </article>
+
+  <article>
     <p>The fourth <a href="https://bnpnetworking2026.github.io/"><b>Bayesian
     Nonparametrics Networking Workshop</b></a> was held in <b>Seoul, South
     Korea</b>, <b>July 6–10, 2026</b>.</p>
